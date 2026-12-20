@@ -10,7 +10,7 @@ Dernière version : **[Releases › Latest](../../releases/latest)**
 
 | Système | Fichier | Remarque |
 |---|---|---|
-| Windows | `Ruche Setup x.y.z.exe` | Installateur non signé : à l'avertissement SmartScreen, cliquez « Informations complémentaires » puis « Exécuter quand même ». |
+| Windows | `Ruche-Setup-x.y.z.exe` | Installateur non signé : à l'avertissement SmartScreen, cliquez « Informations complémentaires » puis « Exécuter quand même ». |
 | macOS (Apple Silicon) | `Ruche-x.y.z-arm64.dmg` | Non signé : la première fois, clic droit sur Ruche > « Ouvrir ». |
 | Linux | `Ruche-x.y.z.AppImage` | `chmod +x Ruche-x.y.z.AppImage`, puis double-clic. |
 
